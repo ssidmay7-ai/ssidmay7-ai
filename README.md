@@ -1,54 +1,34 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome%20to%20Siddharth's%20Profile&fontSize=50&animation=fadeIn" alt="Header Banner" />
-</div>
+<img src="./sid.svg" width="100%" alt="Siddharth S — Information Technology at MIT Chennai, Class of 2029">
 
-<h1 align="center">Hi there, I'm Siddharth S 👋</h1>
-<p align="center"><em>Student at MIT Chennai | Building robust solutions in C++ & Python</em></p>
+<p>Hi, I’m Sid, a second-year B.Tech student at Madras Institute of Technology, Anna University. I build full-stack applications and have a particular interest in how backend systems handle incomplete or repeated data.</p>
 
----
+<p><a href="https://www.linkedin.com/in/siddharth-s-it">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://github.com/ssidmay7-ai?tab=repositories">All repositories ↗</a></p>
 
-### 💫 About Me
+<h2>Selected projects</h2>
 
-I am a passionate developer focused on turning complex problems into efficient and reliable systems. I enjoy working on backend architecture, database schema design, and clean frontend integrations.
+<p><strong>01 &nbsp; / &nbsp; <a href="https://github.com/ssidmay7-ai/FleetSight">FleetSight ↗</a></strong> &nbsp; <code>Python</code> <code>FastAPI</code> <code>SQLite</code></p>
+<p>Several buses can spot the same pothole. FleetSight checks sightings within 25 metres and three days of each other to group repeat reports into one record. <a href="https://github.com/ssidmay7-ai/FleetSight/blob/main/backend/fusion.py">See the matching logic ↗</a></p>
 
-*   🔭 **Currently working on:** A digital campus wallet system and OptiGroup (an automated student group allocation & project tracking system).
-*   🌱 **Currently learning:** Advanced DBMS concepts like ACID compliance, BCNF, and ARIES recovery.
-*   👯 **Looking to collaborate on:** Database-driven applications, C++ projects, or innovative student tools.
-*   💬 **Ask me about:** Modern C++ (C++17/20), Python, SQL (MySQL/PostgreSQL), and Object-Oriented Programming.
-*   ⚡ **Fun fact:** I love bridging the gap between heavy backend database logic and interactive HTML/CSS/JS interfaces.
+<p><strong>02 &nbsp; / &nbsp; <a href="https://github.com/ssidmay7-ai/Airwise">AirWise ↗</a></strong> &nbsp; <code>JavaScript</code> <code>Gemini</code></p>
+<p>AirWise turns local air quality readings and household routines into a daily briefing. If Gemini is unavailable, a set of rules generates the briefing instead. <a href="https://github.com/ssidmay7-ai/Airwise/blob/main/lib/genai.js">See the fallback logic ↗</a></p>
 
----
+<h2>On my desk</h2>
 
-### 🛠️ Tech Stack & Tools
+<p><strong>Building</strong> &nbsp; QLess, a campus food ordering app.<br>
+<strong>Exploring</strong> &nbsp; How can we estimate pickup times when dozens of orders arrive at once?</p>
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,mysql,postgres,sqlite,html,css,js,github,vscode&perline=10" alt="My Skills" />
-  </a>
-</div>
+<!-- recent:start -->
+<!-- recent:end -->
 
----
+<h2>Tech stack</h2>
 
-### 📈 GitHub Analytics
+<strong>Languages</strong> &nbsp; <code>C++</code> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code><br>
+<strong>Web</strong> &nbsp; <code>React</code> <code>Next.js</code> <code>FastAPI</code><br>
+<strong>Databases</strong> &nbsp; <code>PostgreSQL</code> <code>MySQL</code> <code>SQLite</code>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ssidmay7-ai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ssidmay7-ai&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
-</div>
+<h2>GitHub activity</h2>
 
-<br>
+<a href="https://github.com/ssidmay7-ai#js-contribution-activity"><img src="./activity.svg" width="100%" alt="GitHub contributions, active days and best streak over the last 26 weeks"></a>
 
-<div align="center">
-  <h3 align="center">My Contribution Graph</h3>
-  <img src="https://ghchart.rshah.org/ssidmay7-ai" alt="Siddharth's Contribution Heatmap" />
-</div>
+<p><img src="https://komarev.com/ghpvc/?username=ssidmay7-ai&amp;label=Profile%20views&amp;color=586828&amp;style=flat" alt="Profile views"></p>
 
----
-
-### 📫 Let's Connect!
-
-<div align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>

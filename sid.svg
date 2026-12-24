@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310">
+<rect width="1200" height="310" rx="18" fill="#111"/>
+<g fill="#d6f45a" font-family="monospace" font-size="21" letter-spacing="2"><text x="54" y="56">SID. / CHENNAI, IN</text></g>
+<text x="43" y="204" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="141" letter-spacing="-9" fill="#f7f7f2">Siddharth S<tspan fill="#d6f45a">.</tspan></text>
+<text x="54" y="265" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#f7f7f2">Information Technology  ·  MIT Chennai  ·  Class of 2029</text>
+<style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes ripple {0%,100%{transform:scaleY(.78)}50%{transform:scaleY(1.34)}}
+@media (prefers-reduced-motion:no-preference){
+.wheel{animation:spin 36s linear infinite}
+.ring{animation:ripple 8s ease-in-out infinite}
+}
+</style>
+<g transform="translate(1000 155)"><g class="wheel" fill="none" stroke="#d6f45a" stroke-width="2.6">
+<g transform="rotate(-75)"><g class="ring" style="animation-delay:-0.000s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-70)"><g class="ring" style="animation-delay:-0.296s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-65)"><g class="ring" style="animation-delay:-0.593s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-60)"><g class="ring" style="animation-delay:-0.889s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-55)"><g class="ring" style="animation-delay:-1.185s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-50)"><g class="ring" style="animation-delay:-1.481s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-45)"><g class="ring" style="animation-delay:-1.778s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-40)"><g class="ring" style="animation-delay:-2.074s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-35)"><g class="ring" style="animation-delay:-2.370s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-30)"><g class="ring" style="animation-delay:-2.667s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-25)"><g class="ring" style="animation-delay:-2.963s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-20)"><g class="ring" style="animation-delay:-3.259s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-15)"><g class="ring" style="animation-delay:-3.556s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-10)"><g class="ring" style="animation-delay:-3.852s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(-5)"><g class="ring" style="animation-delay:-4.148s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(0)"><g class="ring" style="animation-delay:-4.444s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(5)"><g class="ring" style="animation-delay:-4.741s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(10)"><g class="ring" style="animation-delay:-5.037s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(15)"><g class="ring" style="animation-delay:-5.333s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(20)"><g class="ring" style="animation-delay:-5.630s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(25)"><g class="ring" style="animation-delay:-5.926s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(30)"><g class="ring" style="animation-delay:-6.222s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(35)"><g class="ring" style="animation-delay:-6.519s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(40)"><g class="ring" style="animation-delay:-6.815s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(45)"><g class="ring" style="animation-delay:-7.111s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(50)"><g class="ring" style="animation-delay:-7.407s"><ellipse rx="144" ry="60" /></g></g>
+<g transform="rotate(55)"><g class="ring" style="animation-delay:-7.704s"><ellipse rx="144" ry="60" /></g></g>
+</g></g></svg>
