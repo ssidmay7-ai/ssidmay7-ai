@@ -18,7 +18,7 @@
 <strong>Exploring</strong> &nbsp; How can we estimate pickup times when dozens of orders arrive at once?</p>
 
 <!-- recent:start -->
-<p>Recently pushed to &nbsp; <a href="https://github.com/ssidmay7-ai/Airwise">Airwise</a> &nbsp; · &nbsp; Updated 25 Dec 2026</p>
+<p>Recently pushed to &nbsp; <a href="https://github.com/ssidmay7-ai/LeetCode">LeetCode</a> · <a href="https://github.com/ssidmay7-ai/Airwise">Airwise</a> &nbsp; · &nbsp; Updated 25 Dec 2026</p>
 <!-- recent:end -->
 
 <h2>Tech stack</h2>
