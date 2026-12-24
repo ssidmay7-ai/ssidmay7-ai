@@ -27,6 +27,12 @@
 <strong>Web</strong> &nbsp; <code>React</code> <code>Next.js</code> <code>FastAPI</code><br>
 <strong>Databases</strong> &nbsp; <code>PostgreSQL</code> <code>MySQL</code> <code>SQLite</code>
 
+<h2>Problem solving</h2>
+
+<p><a href="https://leetcode.com/u/theimpeccableSid/">LeetCode · @theimpeccableSid ↗</a></p>
+
+<a href="https://leetcode.com/u/theimpeccableSid/"><img src="https://leetcard.jacoblin.cool/theimpeccableSid?theme=dark&amp;hide=ranking" width="495" alt="LeetCode problems solved by difficulty"></a>
+
 <h2>GitHub activity</h2>
 
 <a href="https://github.com/ssidmay7-ai#js-contribution-activity"><img src="./activity.svg" width="100%" alt="GitHub contributions, active days and best streak over the last 26 weeks"></a>
